@@ -1,4 +1,10 @@
-🕵️ TorRecon Documentation
+# TorRecon • Project documentation
+
+[Return to the project overview](README.md)
+
+## Interpreting results responsibly
+
+A network observation describes a point in time. It does not establish ownership, intent or a confirmed vulnerability. Separate direct observations from hypotheses in any report, record the approved scope and delete unnecessary personal data. Review sections 8 and 11 for limitations and responsible use.
 
 ---
 
