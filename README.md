@@ -1,4 +1,8 @@
-# 🕵️‍♂️ TorRecon
+# TorRecon
+
+**Scope and privacy.** This research project is intended for authorized lab work. Tor does not guarantee anonymity. Treat network identifiers, timestamps and collected results as sensitive. Use synthetic examples in public reports and remove identifying metadata before sharing evidence.
+
+See [documentation](DOCUMENTATION.md) for the project's limitations and ethical boundaries.
 ### OPSEC-Aware Tor Reconnaissance Toolkit
 
 ![Python](https://img.shields.io/badge/Python-3.12+-blue?logo=python)
